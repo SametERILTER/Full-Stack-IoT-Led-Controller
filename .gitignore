@@ -1,0 +1,24 @@
+# Excluded desktop control panel
+desktop/
+
+# Secrets & local configuration
+esp32/config.h
+esp32/wifiLed/config.h
+ledControl/.env
+ledControl/.env.local
+
+# Backups & scratch files
+esp32/music_send.backup.py
+esp32/__pycache__/
+unnamed.jpg
+*.pyc
+
+# Expo / Node / Build artifacts
+ledControl/node_modules/
+ledControl/.expo/
+ledControl/dist/
+ledControl/.expo-verify-dist/
+
+# OS files
+.DS_Store
+Thumbs.db
