@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "ledControl",
+    "slug": "ledControl",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#08090C"
+      },
+      "package": "com.samet603460.ledControl"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "45f6ed40-5cc6-45b5-8a44-68c72aa6e984"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#08090C"
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}
